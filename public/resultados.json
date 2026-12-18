@@ -1,18 +1,11 @@
 {
-"gerado_em": "2026-12-17",
+"gerado_em": "2026-12-18",
 "temporada": "3T26",
 "fontes": [
 "pesquisa conferida (dados/resultados_pesquisa.json)",
 "Yahoo Finance (estimativa) para o resto"
 ],
 "eventos": [
-{
-"ticker": "BHIA3",
-"data": "2026-12-10",
-"quando": "?",
-"confianca": "estimada",
-"fonte": "Yahoo Finance"
-},
 {
 "ticker": "SANB3",
 "data": "2027-02-03",
