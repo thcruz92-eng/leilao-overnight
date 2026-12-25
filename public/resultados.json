@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-24",
+"gerado_em": "2026-12-25",
 "temporada": "3T26",
 "fontes": [
 "pesquisa conferida (dados/resultados_pesquisa.json)",
@@ -30,6 +30,13 @@
 {
 "ticker": "GRND3",
 "data": "2027-02-25",
+"quando": "?",
+"confianca": "yahoo",
+"fonte": "Yahoo Finance"
+},
+{
+"ticker": "KLBN3",
+"data": "2027-03-10",
 "quando": "?",
 "confianca": "yahoo",
 "fonte": "Yahoo Finance"
